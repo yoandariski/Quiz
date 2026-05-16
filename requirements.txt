@@ -1,0 +1,8 @@
+mlflow
+scikit-learn
+bayesian-optimization
+joblib
+streamlit
+dagshub
+scikit-optimize
+imbalanced-learn
